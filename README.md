@@ -1,4 +1,13 @@
 # NexusGuard — Investigation Studio
+[![Engine tests](https://github.com/Aayushisingh001/NexusGuard/actions/workflows/test.yml/badge.svg)](https://github.com/Aayushisingh001/NexusGuard/actions/workflows/test.yml)
+[![Version](https://img.shields.io/badge/version-v1.0.0-blue)](https://github.com/Aayushisingh001/NexusGuard/releases/tag/v1.0.0)
+![Release](https://img.shields.io/badge/release-preview-orange)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
+![Privacy](https://img.shields.io/badge/privacy-local--first-teal)
+![Platform](https://img.shields.io/badge/platform-PWA-blue)
+
+**[Launch NexusGuard →](https://aayushisingh001.github.io/NexusGuard/)**
+
 
 Local-first security event analysis and explainable incident correlation. A browser-based SOC learning and investigation prototype, not a production SIEM.
 
